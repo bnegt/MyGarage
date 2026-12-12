@@ -1,0 +1,3 @@
+# editor lock and backup files
+.~*
+*.lock
