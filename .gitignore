@@ -1,3 +1,7 @@
 # editor lock and backup files
 .~*
 *.lock
+
+# backups and generated NC programs
+*.bak
+*.nc
