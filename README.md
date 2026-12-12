@@ -6,15 +6,18 @@ Documentation of things designed and made in the garage: CAD models, print files
 
 | Project | What it is |
 |---|---|
-| [ER20](ER20/) | ER20 collet model and a 3D-printed holder for 12 collets |
+| [ER20](Parts/ER20/) | ER20 collet model |
+| [ER20-holder](Parts/ER20-holder/) | 3D-printed holder for 12 ER20 collets |
+| [ER32](Parts/ER32/) | ER32 collet model |
 
 ## Layout
 
-Each project has its own folder:
+Each part has its own folder under `Parts/`:
 
 | Folder | Contents |
 |---|---|
-| `cad/` | SolidCraft designs (`.sc`) and STEP files |
-| `stl/` | Files for 3D printing |
-| `cam/` | CamCraft projects and G-code |
-| `img/` | Preview images |
+| `CAD/` | SolidCraft designs (`.sc`) and STEP files |
+| `CAM/` | CamCraft projects and G-code |
+| `STL/` | Meshes exported from the designs |
+| `3D-Print/` | Slicer projects and printer files |
+| `IMG/` | Preview images |
