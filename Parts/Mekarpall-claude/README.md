@@ -1,7 +1,8 @@
 # Mekarpall-claude
 
 Low workshop stool (for example for sitting while changing tyres), made from 45x45 timber and 10 mm plywood.
-Modelled in SolidCraft; parametric (`L`, `W`, `H`, `rg`, `ply`, `ov`, `lowz`, `clr`).
+The legs are turned on a rotary 4th axis from 45x45 stock: square blocks are left where the rails join, with tapered round shafts and feet in between.
+Modelled in SolidCraft; parametric (`L`, `W`, `H`, `rg`, `ply`, `ov`, `lowz`, `clr`, leg radii `rs1`, `rs2`, `rf1`, `rf0`).
 
 ![Render](IMG/Mekarpall-claude-render.png)
 
@@ -18,7 +19,7 @@ Modelled in SolidCraft; parametric (`L`, `W`, `H`, `rg`, `ply`, `ov`, `lowz`, `c
 
 | Part | Qty | Size (mm) | Material |
 |---|---|---|---|
-| Leg (`Ben`) | 4 | 45x45x290 | 45x45 timber |
+| Leg (`Ben`), turned on 4th axis | 4 | 45x45x290 stock | 45x45 timber |
 | Upper long rail (`Ovre_lang`) | 2 | 45x45x310 | 45x45 timber |
 | Upper short rail (`Ovre_kort`) | 2 | 45x45x210 | 45x45 timber |
 | Lower long rail (`Nedre_lang`) | 2 | 45x45x310 | 45x45 timber |
@@ -26,7 +27,16 @@ Modelled in SolidCraft; parametric (`L`, `W`, `H`, `rg`, `ply`, `ov`, `lowz`, `c
 | Seat (`Sits`) | 1 | 420x320x10, R20 corners | 10 mm plywood |
 | Shelf (`Hylla`) | 1 | 400x300x10, 4 corner notches 46x46 (R3 in the inner corners) | 10 mm plywood |
 
-Total timber: 3.24 m of 45x45.
+Total timber: 3.24 m of 45x45 (legs are turned from the same stock).
+
+## Leg profile (turned)
+
+| Zone (height above floor) | Shape |
+|---|---|
+| 245-290 | square block 45x45 (upper rails) |
+| 105-245 | tapered shaft, R19 at top to R15 at bottom |
+| 60-105 | square block 45x45 (lower rails) |
+| 0-60 | tapered foot, R19 at top to R14 at the floor |
 
 ## Construction
 
@@ -36,7 +46,7 @@ Total timber: 3.24 m of 45x45.
 
 ## Checks (SolidCraft)
 
-- Bounding box 420 x 320 x 300, 14 bodies, total volume 9 017 004 mm³ as calculated.
+- Bounding box 420 x 320 x 300, 14 bodies, total volume 8 114 627 mm³ as calculated (each leg 361 656 mm³).
 - `inspect.interference`: 0 overlaps, also after changing L, W and H (500/350/350).
 
 ## Files
