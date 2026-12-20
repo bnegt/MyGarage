@@ -17,3 +17,12 @@ The rolled hat hides the eyes and the full beard covers the mouth. Broad cuffs, 
 For a smaller carving, uniform scaling to 95% gives a 99.75 mm length and a 39.9 mm maximum diameter. To change only the height in Blender, select SmoothSanta and press S then Z. Export selected geometry to STL with Forward −Z, Up X, scale 1, Scene Unit off. Each Blender unit represents one millimeter.
 
 Run `python CAD/santa.py` from this project with Python 3.11, bpy 4.5.3, NumPy 1.26.4 and SciPy 1.17.1 to regenerate the model, STL and renders. This replaces those files.
+
+## Color and painted wood finishes
+
+| Solid color | Painted wood |
+|---|---|
+| ![Red and ivory Santa](IMG/Color.png) | ![Wood grain with gold trim and Nordic stars](IMG/Painted.png) |
+| [Blender scene](CAD/SmoothSanta-Color.blend) | [Blender scene](CAD/SmoothSanta-Painted.blend) |
+
+Both finishes use the original carving geometry. Run [finishes.py](CAD/finishes.py) with the Python environment above to regenerate both scenes and renders from the original Blender model.
