@@ -10,6 +10,7 @@ Documentation of things designed and made in the garage: CAD models, print files
 | [ER20-holder](Parts/ER20-holder/) | 3D-printed holder for 12 ER20 collets |
 | [ER32](Parts/ER32/) | ER32 collet model |
 | [Mekarpall-claude](Parts/Mekarpall-claude/) | Low workshop stool, 45x45 timber and 10 mm plywood |
+| [Santa](Parts/Santa/) | Rotary CNC Santa for 45 × 45 mm lumber |
 
 ## Layout
 
