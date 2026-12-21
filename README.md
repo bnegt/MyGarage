@@ -12,6 +12,7 @@ Documentation of things designed and made in the garage: CAD models, print files
 | [Mekarpall-claude](Parts/Mekarpall-claude/) | Low workshop stool, 45x45 timber and 10 mm plywood |
 | [Santa](Parts/Santa/) | Rotary CNC Santa for 45 × 45 mm lumber |
 | [Smooth Santa](Parts/Santa-Smooth/) | Low hat and full beard for simpler rotary carving |
+| [Pinecone](Parts/Pinecone/) | Parametric pendant shade with 60 identical leaves and five DXF profiles |
 
 ## Layout
 
