@@ -1,0 +1,7 @@
+__pycache__/
+gerber/
+checks.json
+drc-kicad.json
+*.kicad_prl
+*.kicad_pro
+fp-info-cache

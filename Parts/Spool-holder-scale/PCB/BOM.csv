@@ -1,0 +1,23 @@
+Refs,Qty,Value,Footprint,Note
+J1,1,4xAA,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,JST XH 2 pin
+F1,1,0.5A 15V,Fuse_1812_4532Metric,"Resettable fuse 1812, 0.5 A hold"
+Q1,1,AO3401A,SOT-23,Reverse polarity protection
+R1 R3 R6 R8 R9,5,100k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+C1 C2 C5,3,10u 16V,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,X5R or X7R
+U1,1,HT7833,SOT89,"3.3 V 500 mA, 8 V max in, SOT-89 (1 GND, 2 VIN, 3 VOUT)"
+Q2,1,AO3401A,SOT-23,Disconnects the battery when USB is present
+D1,1,1N5819W,D_SOD-123,Bridges the moment USB is unplugged
+R2,1,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+C3,1,220u 10V,CP_Radial_D6.3mm_P2.50mm,"Wifi current peaks, max 11 mm tall"
+C4 C6,2,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+Q3,1,AO3401A,SOT-23,Power switch for HX711 and display
+R4,1,1M,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R5,1,470k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R7,1,150k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+U2,1,XIAO ESP32-C6,XIAO,"On two 1x7 female headers, 8.5 mm"
+J2,1,CELL LEFT,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST XH 4 pin
+J3,1,CELL RIGHT,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST XH 4 pin
+J4,1,TO HX711 J1,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST XH 4 pin
+J5,1,HX711,PinSocket_1x04_P2.54mm_Vertical,"Female header 1x4, 8.5 mm"
+J6,1,OLED,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST XH 4 pin
+J7,1,BUTTONS,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST XH 3 pin
