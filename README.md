@@ -15,6 +15,7 @@ Documentation of things designed and made in the garage: CAD models, print files
 | [Smooth Santa R4](Parts/Santa-Smooth-R4/) | Rotary Santa shaped for an 8 mm ball nose |
 | [Pinecone](Parts/Pinecone/) | Parametric pendant shade with 60 identical leaves and five DXF profiles |
 | [Pinecone 7 mm](Parts/Pinecone-7mm/) | Larger pendant with 48 identical leaves and 3 mm router profiles |
+| [Spool holder scale](Parts/Spool-holder-scale/) | Spool holder that weighs the filament, with display, wifi and AA or USB power |
 
 ## Layout
 
